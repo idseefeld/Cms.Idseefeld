@@ -29,7 +29,7 @@
     var rotateStyle = new HtmlFormattableString(content.Rotation == 0
        ? ""
        : $"style=\"margin: var(--wysiwg-figure-margin, 0);transform: var(--wysiwg-figure-transform, rotate({content.Rotation}deg));{layerLevelStyle}\"");
-    var rotateClass = content.Rotation == null ? "" : "class=\"rotate\"";
+    var rotateClass = content.Rotation == 0 ? "" : "class=\"rotate\"";
     var colorStyle = new HtmlFormattableString(string.IsNullOrEmpty(color) ? "" : $"{rotateClass} style=\"color: var(--wysiwg-figcaption-color,{color});\"");
     if (content.MediaItem.ContentType.Alias == Conventions.MediaTypes.Folder)
     {
