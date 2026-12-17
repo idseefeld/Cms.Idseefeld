@@ -6,13 +6,10 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="MessagePack" Version="3.1.12" />
 		<PackageReference Include="NWebsec.AspNetCore.Middleware" Version="3.0.0" />
-		<PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
-		<PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.13" />
-		<PackageReference Include="Umbraco.Cms" Version="18.3.2" />
-		<PackageReference Include="Umbraco.Community.WysiwgUmbracoCommunityExtensions" Version="18.3.2" />
-		<PackageReference Include="uSync" Version="18.3.1" />
+		<PackageReference Include="Umbraco.Cms" Version="18.4.1" />
+		<PackageReference Include="Umbraco.Community.WysiwgUmbracoCommunityExtensions" Version="18.3.4" />
+		<PackageReference Include="uSync" Version="18.3.5" />
 	</ItemGroup>
 
 </Project>
